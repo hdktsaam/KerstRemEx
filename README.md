@@ -18,4 +18,4 @@ Winnen ze de match krijgen ze 4p, gelijkspel 2p, verlies = 0 maar wordt ook gere
 | speler/<<int:id>> | de gegevens van een speler op basis van zijn id |
 | speler/ | een array van alle spelers |
 | matchPunten/resultaat/<<int:idSpeler>>/<<int:matchCode>> | het resultaat opvragen van een speler op een match  |
-| punten/<int:idSpeler> | 1 resultaat= totaal van die speler |
+| punten/<<int:idSpeler>> | 1 resultaat= totaal van die speler |
